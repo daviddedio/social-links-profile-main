@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+    --color-green-text: hsl(75, 94%, 57%);
+    --color-white-text: hsl(0, 0%, 100%);
+    --color-button-grey: hsl(0, 0%, 20%);
+    --color-card-grey: hsl(0, 0%, 12%);
+    --color-background-grey: hsl(0, 0%, 8%);
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 400 600 700;
+    font-display: swap;
+    src: url("/assets/fonts/Inter-Italic-VariableFont_opsz\,wght.ttf") format("woff2");
+}
+
+.btn{
+    @apply text-sm w-[90%] mx-auto my-2 text-white-text font-bold bg-button-grey rounded-md py-3 hover:bg-green-text hover:text-button-grey
+}
